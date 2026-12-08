@@ -33,7 +33,6 @@ SOCIALS = [  # (label, logo, colour, url)
 ]
 ORGS = [  # (label, url)
     ("ZAL-Analytics", "https://github.com/ZAL-Analytics"),
-    ("Compressor Systems Holland", "https://github.com/Compressor-Systems-Holland-B-V"),
 ]
 
 SKILLS = [  # (kanji, title, [(label, simple-icons logo or "", hex colour)])
@@ -63,7 +62,7 @@ LINKEDIN_TAGS = ["Rust", "C++", "CUDA", "HIP / ROCm", "PTX / SASS", "vLLM", "NVI
                  "llm-d", "Kubernetes", "Docker", "RAG", "MCP", "AI Agents", "Knowledge Graphs", "Quantization", "Kernel Tuning", "Profiling"]  # stack tags on the LinkedIn banner
 
 EXTRA_DOWNLOADS = 0  # downloads from sources not tracked automatically (PyPI, Docker, ...)
-STATS_FALLBACK = {"stars": 141, "repos": 50, "downloads": 25246, "crates": 54, "followers": 8}  # used if the APIs are unreachable
+STATS_FALLBACK = {"stars": 74, "repos": 33, "downloads": 25623, "crates": 4, "followers": 9}  # used if the APIs are unreachable
 
 # oldest → newest (current employer last)
 JOURNEY = [("NXP", "壱"), ("Lucidy", "弐"), ("AIM Sport", "参"), ("Nscale", "肆"), ("Tether", "伍"), ("ZAL Analytics", "今")]
@@ -880,7 +879,6 @@ I also build the layer between raw data and the AI that reasons over it: **entit
 I care about the parts most people skip: **profiling, kernels, portability across heterogeneous back-ends, and reproducibility.**
 
 - 🏯 **Now:** AI Performance Engineer at [ZAL Analytics](https://www.zal-analytics.ch) — air-gapped AI & data intelligence
-- 🔩 **Also:** building with [Compressor Systems Holland](https://github.com/Compressor-Systems-Holland-B-V)
 - 🌍 Dutch citizen · 5+ years across NL, CH, FR, BE and NO
 - 🗣️ English · Dutch · French · German
 - 🎓 MSc Data Science · BSc Technical Informatics
