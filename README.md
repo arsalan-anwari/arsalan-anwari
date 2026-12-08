@@ -5,7 +5,9 @@
 
 <a href="https://www.linkedin.com/in/arsalan-anwari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:arsalan@anwari.nl"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
 <a href="https://github.com/ZAL-Analytics"><img src="https://img.shields.io/badge/GitHub%20%C2%B7%20ZAL--Analytics-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub · ZAL-Analytics" /></a>
+<a href="https://github.com/Compressor-Systems-Holland-B-V"><img src="https://img.shields.io/badge/GitHub%20%C2%B7%20Compressor%20Systems%20Holland-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub · Compressor Systems Holland" /></a>
 
 </div>
 
@@ -18,6 +20,7 @@ I also build the layer between raw data and the AI that reasons over it: **entit
 I care about the parts most people skip: **profiling, kernels, portability across heterogeneous back-ends, and reproducibility.**
 
 - 🏯 **Now:** AI Performance Engineer at [ZAL Analytics](https://www.zal-analytics.ch) — air-gapped AI & data intelligence
+- 🔩 **Also:** building with [Compressor Systems Holland](https://github.com/Compressor-Systems-Holland-B-V)
 - 🌍 Dutch citizen · 5+ years across NL, CH, FR, BE and NO
 - 🗣️ English · Dutch · French · German
 - 🎓 MSc Data Science · BSc Technical Informatics
