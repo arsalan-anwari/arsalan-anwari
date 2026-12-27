@@ -19,7 +19,7 @@ from urllib.parse import quote
 USER = "arsalan-anwari"
 NAME = "ARSALAN ANWARI"
 NAME_JP = "アルサラン・アンワリ"
-ROLE = "AI Performance Engineer  ·  ZAL Analytics"
+ROLE = "AI Engineer  ·  Xyntrel"
 TAGLINES = [  # typed out one after another in the header
     "> squeezing models onto silicon, GB200 racks to embedded boards",
     "> Rust · C · C++ · CUDA · HIP · Vulkan · Python",
@@ -31,9 +31,7 @@ SOCIALS = [  # (label, logo, colour, url)
     ("LinkedIn", "linkedin", "0A66C2", "https://www.linkedin.com/in/arsalan-anwari/"),
     ("Email", "gmail", "D14836", "mailto:arsalan@anwari.nl"),
 ]
-ORGS = [  # (label, url)
-    ("ZAL-Analytics", "https://github.com/ZAL-Analytics"),
-]
+ORGS = []  # (label, url)
 
 SKILLS = [  # (kanji, title, [(label, simple-icons logo or "", hex colour)])
     ("言語", "Languages", [
@@ -65,7 +63,7 @@ EXTRA_DOWNLOADS = 0  # downloads from sources not tracked automatically (PyPI, D
 STATS_FALLBACK = {"stars": 74, "repos": 33, "downloads": 25623, "crates": 4, "followers": 9}  # used if the APIs are unreachable
 
 # oldest → newest (current employer last)
-JOURNEY = [("NXP", "壱"), ("Lucidy", "弐"), ("AIM Sport", "参"), ("Nscale", "肆"), ("Tether", "伍"), ("ZAL Analytics", "今")]
+JOURNEY = [("NXP", "壱"), ("AMD", "弐"), ("AIM Sport", "参"), ("Nscale", "肆"), ("Tether", "伍"), ("Xyntrel", "今")]
 
 # palette (daylight)
 INK, INK2 = "#22303c", "#55606b"
@@ -878,7 +876,7 @@ I also build the layer between raw data and the AI that reasons over it: **entit
 
 I care about the parts most people skip: **profiling, kernels, portability across heterogeneous back-ends, and reproducibility.**
 
-- 🏯 **Now:** AI Performance Engineer at [ZAL Analytics](https://www.zal-analytics.ch) — air-gapped AI & data intelligence
+- 🏯 **Now:** AI Engineer at [Xyntrel](https://xyntrel.com)
 - 🌍 Dutch citizen · 5+ years across NL, CH, FR, BE and NO
 - 🗣️ English · Dutch · French · German
 - 🎓 MSc Data Science · BSc Technical Informatics
